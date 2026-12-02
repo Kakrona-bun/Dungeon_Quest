@@ -44,7 +44,7 @@ public class Dungeon_Quest {
             "#######..#".toCharArray(),
             "#..P...M.#".toCharArray(),
             "#..M..#..#".toCharArray(),
-            "#.k.M.M..#".toCharArray(),
+            "#.K.M.M..#".toCharArray(),
             "#..M.....#".toCharArray(),
             "##....P..#".toCharArray(),
             "#EB..#...#".toCharArray(),
