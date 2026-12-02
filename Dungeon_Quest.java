@@ -78,7 +78,7 @@ public class Dungeon_Quest {
             System.out.println();
         }
         System.out.println("HP: " + hp + "/100 | Potions: " + potions + " | Keys: " + keys+" | Sword: " + sword);
-        System.out.println("@ Player | # Wall | M Monster | B Boss");
+        System.out.println("@ Player | # Wall | M Monster | B Boss | S Sword");
         System.out.println("P Potion | K Key | E Exit");
         System.out.println("W/A/S/D: Move | H: Use potion | Q: Quit");
     }
