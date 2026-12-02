@@ -5,10 +5,6 @@ public class Dungeon_Quest {
         while (!finished) {
             showMap();
             System.out.print("Enter the input: ");
-            if (!input.hasNextLine()) {
-                System.out.println("Input ended. Game closed.");
-                break;
-            }
             String text = input.nextLine().trim();
             if (text.length() != 1) {
                 System.out.println("Please enter one character.");
