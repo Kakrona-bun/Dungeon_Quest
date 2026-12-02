@@ -66,6 +66,8 @@ public class Dungeon_Quest {
         row = 1;
         col = 1;
         mapNumber = 2;
+        keys = 0;
+        bossDefeated = false;
         System.out.println("You entered map 2!");
     }
     // the map, player status and controls.
